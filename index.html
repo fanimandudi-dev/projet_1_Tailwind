@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire Tailwind Responsive</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="border-2 min-h-screen w-full flex items-center justify-center p-4">
+
+    <section class="bg-gray-100  items-center flex flex-col h-full w-full gap-10 lg:max-w-[85%] pb-5 px-20">
+
+        <div class="top flex w-full flex-col lg:flex-row">
+            
+            <div class="left flex flex-col gap-10 basis-full items-center lg:basis-1/2 pt-14 items-start ">
+                <div class="haut px-0 lg:px-1 ">
+                    <h1 class="font-bold text-3xl mb-3 text-center  lg:text-left *:">Contact Us</h1>
+                    <p class=" text-gray-800 text-center w-full  lg:text-left w-87.5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut expedita dicta corporis architecto, repellendus harum neque facilis?</p>
+                </div>
+
+                <div class="bas pb-12 w-full lg:w-65 ">
+                    <address class="flex flex-col gap-3  items-center not-italic ">
+                        <div class="flex items-center gap-5 w-61.25">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fd8544" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+                            <a href="mailto:example@gmail.com">example@gmail.com</a>                </div>
+
+                        <div class="flex items-center gap-5  w-61.25">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fd8544" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg> 
+                            <a href="tel:+441236547890">+44 123 654 7890</a>
+                        </div>
+
+                        <div class="flex items-start gap-5  w-61.25"">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fd8544" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                            <p>4074 Ebert Summit suite 375 <br> lake Leonardchester</p>
+                        </div>
+                    </address>
+                </div>
+            </div> 
+
+            <div class="right w-full  basis-full lg:basis-1/2 flex justify-center items-center p-4 ">
+                <form action="" class="w-full min-w-[300px] h-auto flex flex-col gap-4 lg:p-6 sm: p-3 shadow-2xl rounded-xs ">
+                    <input type="text" class="border border-gray-100 rounded-sm bg-white h-12 w-full p-3 capitalize" placeholder="name">
+                    <input type="email" placeholder="email" class="border border-gray-100 rounded-sm bg-white h-12 w-full p-3 capitalize">
+                    <input type="text" class="border border-gray-100 rounded-sm bg-white h-12 w-full p-3 capitalize" placeholder="website">
+                    <textarea rows="5" class="border border-gray-100 rounded-sm bg-white w-full p-3 capitalize" placeholder="message"></textarea>
+                    <button type="submit" class="h-12 capitalize w-full bg-linear-to-r from-[#1708bd] to-[#ed0498] text-white cursor-pointer">Submit</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="bottom w-full flex flex-col md:flex-row gap-10 p-6">
+            <div class="left flex flex-col gap-3 min-w-50">
+                <h2 class="font-bold text-2xl">AR-SHAKIR</h2>
+                <div class="contact flex flex-col gap-1">
+                    <a href="mailto:ashkir123@gmail.com" class="hover:underline">ashkir123@gmail.com</a>
+                    <a href="tel:+4588435849">+ 458 843 5849</a>
+                </div>
+                <div class="icones flex gap-3 shadow-6xl ">
+                    <svg  fill="none" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke="#2647ab" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    <svg    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0a2ac7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+             <svg xmlns="http://www.w3.org/2000/svg" height="24" width="24" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path fill="#2967d1" d="M160 96C124.7 96 96 124.7 96 160L96 480C96 515.3 124.7 544 160 544L258.2 544L258.2 398.2L205.4 398.2L205.4 320L258.2 320L258.2 286.3C258.2 199.2 297.6 158.8 383.2 158.8C399.4 158.8 427.4 162 438.9 165.2L438.9 236C432.9 235.4 422.4 235 409.3 235C367.3 235 351.1 250.9 351.1 292.2L351.1 320L434.7 320L420.3 398.2L351 398.2L351 544L480 544C515.3 544 544 515.3 544 480L544 160C544 124.7 515.3 96 480 96L160 96z"/></svg>$
+                </div>
+            </div>
+
+            <div class="right flex flex-wrap grow justify-between gap-8">
+                <div class="blog flex flex-col gap-3">
+                    <h2 class="font-bold text-xl">Blog</h2>
+                    <div class="content text-sm flex flex-col gap-1.5 text-gray-900">
+                        <p>Company</p><p>Career</p><p>Mobile</p><p>How it works</p>
+                    </div>
+                </div>
+
+                <div class="about flex flex-col gap-3">
+                    <h2 class="font-bold text-xl">About</h2>
+                    <div class="content text-sm flex flex-col gap-1.5 text-gray-900">
+                        <p>Contact us</p><p>About us</p><p>FAQ</p><p>Our team</p>
+                    </div>
+                </div>
+
+                <div class="Product flex flex-col gap-3">
+                    <h2 class="font-bold text-xl">Product</h2>
+                    <div class="content text-sm flex flex-col gap-1.5 text-gray-900">
+                        <p>Term of use</p><p>Privacy Policy</p><p>Log in</p>
+                    </div>
+                </div>
+
+                <div class="Download flex flex-col gap-3">
+                    <h2 class="font-bold text-xl">Download</h2>
+                    <div class="content text-sm flex flex-col gap-1.5 text-gray-900">
+                        <p>Google play</p><p>Apple store</p><p>Desktop</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
